@@ -31,5 +31,3 @@
 | 2026-10 | 19 | 15 |
 | 2026-11 | 11 | 8 |
 | Total | 527 | 252 |
-
-The count includes merges and counts each commit once. Days and months use the local date on each author timestamp. An active day is any day with at least one commit. The 456-day span is the difference between the first and last dates, not time spent working.

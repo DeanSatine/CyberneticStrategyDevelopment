@@ -1,31 +1,29 @@
 # Development Timeline
 
-A look at what changed as the game took shape.
-
 ## August-September 2025: Early playable foundations
 
-Early entries record unit behavior, hex-grid movement, traits, and interface work. September adds shop and gold tracking, unit merging, and enemy difficulty adjustments.
+I got units moving on the hex grid, built the shop, and added gold rewards for winning rounds. I fixed 2-star and 3-star merges, reworked Haymaker’s clone, fixed Needlebot’s ability, and tuned the difficulty of enemy waves.
 
 ## October-December 2025: Roster and presentation
 
-The record shows unit additions and reworks alongside animation, combat feedback, and interface fixes. December includes quality-of-life and trait updates for showcasing.
+I did my first augment pass in October and simplified Cobaltine. In November I did a 1-cost unit pass, finished TracerCore, and brought single-player PvE back in the Test 2 scene. In December I got basic networking working and added ShardFrame and the Overloader trait.
 
 ## January-February 2026: Combat and roster iteration
 
-Work continued on units and abilities, alongside combat behavior fixes, trait revisions, and tooltip updates.
+I added BoltJaw and the GodCrafted trait, then reworked KillSwitch and ServoSwing. In February I did an auto-attack pass, worked through the 2-cost units, added Sister Aegis, and reworked Triggershot.
 
 ## March-April 2026: Items become equippable
 
-Item work shows up in March. The April 28 commit marks a practical milestone: units could equip items. Traits and arenas also got attention during this stretch.
+I started building the item system in March and got items equipping on units on April 28. I also reworked SoulSync and Splitshine, added Prototype V, and restructured traits. I tried an attack-speed fix and rolled it back the same day.
 
 ## May-July 2026: Gameplay tuning and usability
 
-Entries cover item additions and fixes, unit adjustments, dragging improvements, camera work, and clearer unit information. July also includes shop and board presentation fixes.
+I set up 1v1 mode in May and started putting the full game systems together in June. I updated the 1-cost cards, added a new carousel, and started work on the Steam client. In July I reworked RNGine, Splitshine, and LitanyNode, then cleaned up the shop and unit info panel.
 
 ## August-September 2026: Multiplayer iteration and build preparation
 
-August was heavy on multiplayer and performance work. In September, the focus broadened to platform builds, customization, and fixing crashes ahead of another playtest.
+I rebuilt the networking and did several multiplayer test passes in August. I also reworked Mechssiah’s flying ability and worked on the Bestest Pilot augment. In September I put together the first Steam build, improved the emote wheel and arena customization, and fixed crashes while refactoring augments.
 
 ## October-November 2026: Playtest polish and combat feedback
 
-October entries record tournament-related gameplay updates, visual polish, and timing fixes. November entries include interface changes and multiple passes on combat sound effects.
+I did a big augment and ballot pass, added a new raid system, and updated gameplay for the tournament in October. In November I did a sound pass for all the 1-costs and worked on sound effects for TracerCore, ShardFrame, and Kurōmushadō.
