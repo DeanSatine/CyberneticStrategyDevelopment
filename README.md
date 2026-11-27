@@ -1,3 +1,6 @@
+<img width="3840" height="1240" alt="SteamLibraryHero2" src="https://github.com/user-attachments/assets/f791cb13-38e6-4353-9eaf-401bd5173d2d" />
+
+
 # Cybernetic Strategy Development History
 
 Cybernetic Strategy is an elite, tactical Sci-Fi Auto Battler where you must craft a legion of Robots within the Dominion in order to be The Strongest. Calculate the most superior strategies to triumph over all as you utilize the power of Magic, Armoury or Brute force to win!
@@ -23,3 +26,4 @@ Find the game on Steam here! - https://store.steampowered.com/app/5226810/Cybern
 | [Development statistics](DEVELOPMENT_STATISTICS.md) | Commit counts, activity by month, and date range |
 | [Commit history](COMMIT_HISTORY.md) | A chronological index with original timestamps and abbreviated IDs |
 
+<img width="1232" height="706" alt="SteamMainCapsule" src="https://github.com/user-attachments/assets/56c75fd5-54d4-453c-98dd-2cf14bd600f0" />
