@@ -1,29 +1,103 @@
 # Development Timeline
 
-## August-September 2025: Early playable foundations
+This is a detailed summary of the timeline of what was made and when of how Cybernetic Strategy developed over the last year and a half.
 
-I got units moving on the hex grid, built the shop, and added gold rewards for winning rounds. I fixed 2-star and 3-star merges, reworked Haymaker’s clone, fixed Needlebot’s ability, and tuned the difficulty of enemy waves.
+## 2025: Getting the first matches working
 
-## October-December 2025: Roster and presentation
+### August: Units, abilities, and traits
 
-I did my first augment pass in October and simplified Cobaltine. In November I did a 1-cost unit pass, finished TracerCore, and brought single-player PvE back in the Test 2 scene. In December I got basic networking working and added ShardFrame and the Overloader trait.
+I started by getting units to act on their own. ManaDrive was one of the early abilities, and I began building traits and the UI that explains them.
 
-## January-February 2026: Combat and roster iteration
+### September: The shop, bench, and round loop
 
-I added BoltJaw and the GodCrafted trait, then reworked KillSwitch and ServoSwing. In February I did an auto-attack pass, worked through the 2-cost units, added Sister Aegis, and reworked Triggershot.
+I got units moving on the hex grid and worked through planning collisions, shop purchases, and the gold counter. The shop began resetting between rounds, with gold awarded for wins. Bench fixes, star-level merges, targeting, and round-end fixes helped the match loop hold together. I also tuned enemy difficulty and revisited Haymaker and Needlebot.
 
-## March-April 2026: Items become equippable
+I added trait descriptions and segmented health bars, then made the Fight button appear only once units were on the board. I fixed units counting twice toward traits and worked on resetting health and mana between fights.
 
-I started building the item system in March and got items equipping on units on April 28. I also reworked SoulSync and Splitshine, added Prototype V, and restructured traits. I tried an attack-speed fix and rolled it back the same day.
+### October: The first augment pass
 
-## May-July 2026: Gameplay tuning and usability
+I got augments working and made another pass on them. I also improved the reroll button and fixed animation issues.
 
-I set up 1v1 mode in May and started putting the full game systems together in June. I updated the 1-cost cards, added a new carousel, and started work on the Steam client. In July I reworked RNGine, Splitshine, and LitanyNode, then cleaned up the shop and unit info panel.
+Cobaltine went through several versions before I simplified it, and Kuromushado got an animation pass.
 
-## August-September 2026: Multiplayer iteration and build preparation
+### November: Early multiplayer attempts and another PvE pass
 
-I rebuilt the networking and did several multiplayer test passes in August. I also reworked Mechssiah’s flying ability and worked on the Bestest Pilot augment. In September I put together the first Steam build, improved the emote wheel and arena customization, and fixed crashes while refactoring augments.
+I worked on multiplayer menus and lobbies and brought single-player PvE back. I also spent time on the 1-cost roster, including KNOX and SwiftFrame.
 
-## October-November 2026: Playtest polish and combat feedback
+I made trait displays more responsive, with work on Hyperdrive and Overmind. I finished TracerCore, worked on MUNCH-R, and gave Patch and Cobaltine another pass alongside Headshot, Forticore, and Clank.
 
-I did a big augment and ballot pass, added a new raid system, and updated gameplay for the tournament in October. In November I did a sound pass for all the 1-costs and worked on sound effects for TracerCore, ShardFrame, and Kurōmushadō.
+### December: Basic networking and a bigger roster
+
+I got basic multiplayer working and continued expanding the roster. ShardFrame, Fireline, Overturn, and PulseFist were part of that stretch, along with work on the Overloader trait.
+
+## 2026: Building out the game and testing it
+
+December's roster work also included SoulSync, SteelShade, IronVeil, K4GE, Bedrock, and Whirlguard. Channeler joined the trait work that month.
+
+### January: Revisiting how units fight
+
+I added units including AutoShot, LockCore, Rotora, and MechClock. KillSwitch and ServoSwing got reworks alongside fixes to unit behavior. GodCrafted received fixes of its own.
+
+I worked on Uplink, Deflector, and Philosopher, revisited MUNCH-R, and developed Aetherion, PlungeDrill, Thunk, and PinPoint.
+
+### February: The 2-cost roster and attack feedback
+
+I worked through a pass on basic attacks and the 2-cost roster. Sister Aegis, Sanguinox, and IronDon appear in this stretch, along with tooltip updates and a Triggershot rework.
+
+Trait work included Repeater, PowerNode, and Overloader. I also worked on MechSoon, Sharplink, OverStrike, and NovaBurst.
+
+### March: Enemy waves, the shop, and early item work
+
+I refined enemy waves and the shop, worked on attack speed, and started building the item system. I also worked on a new arena and units such as Prototype V and Magnetrix.
+
+### April: Units can equip items
+
+I revisited traits and worked on rebuilding networking alongside unit work and made items equippable on units.
+
+Once units could equip items, equipment became another way to build around a unit. I also worked on SocraTech, RNGine, and trait changes.
+
+### May: Reading damage and trying 1v1
+
+I added damage numbers and a unit damage panel so players could see who was doing the work in a fight. I set up 1v1, reworked K4GE, and worked on SocraTech, Master Prime, Kobolt, Shackbyte, and DashBlade.
+
+I improved the item UI, camera, and unit dragging. Sharplink, GraveMarch, and AutoShot got another pass, along with attack speed.
+
+### June: Carousel and Steam client work
+
+I built a new carousel, fixed camera zoom, and began work on the Steam client. I also reworked Headshot, fixed pathfinding issues, and polished PulseFist and IronVeil.
+
+As the full game came together, I updated the 1-cost unit cards and made several passes on adding and improving items.
+
+I worked on Stylet, CoreWeaver, and Haymaker and started another MUNCH-R rework.
+
+### July: Shop and unit inspection
+
+I updated the unit info panel and worked on board visibility. LitanyNode and Splitshine got another look, and the month closed with shopkeeper fixes and interface work.
+
+I worked on emblems, adjusted card sizing, and updated LitanyNode's effects. Board visibility was still a sticking point, so I kept working on what players could see during play.
+
+I reworked Aetherion and continued work on the client and controller animations.
+
+### August: Rebuilding multiplayer
+
+Multiplayer took up much of the month. I put it through several rounds of testing and optimization while also reworking Mechssiah's flying ability and working on augments like Bestest Pilot.
+
+Part of making multiplayer work was making sure traits behaved correctly for each player. I also updated cards and ability descriptions and kept working on items and emblems.
+
+### September: First Steam build and playtest fixes
+
+I put together the first Steam build, improved the emote wheel and arena customization, and worked on augment crashes, lighting, and visibility ahead of another playtest.
+
+The rest of September included a mana-lock fix, work on the five-cost roster and items, and a playtest pass that included the CHLOEE chibi cosmetic. There was also work on Discord integration and Steam update checks.
+
+### October: Ballots, raids, and tournament gameplay
+
+I made a big pass on augments and ballots, worked on raids, and updated gameplay for the tournament. I also tuned timers and visual effects.
+
+Early Access preparation continued alongside avatar, emblem, and cosmetic work.
+
+### November: More sound for individual units
+
+I updated the interface and added combat sounds across the 1-cost roster. I also worked on audio for individual units such as TracerCore, KNOX, AutoShot, Sightline, and Kuromushado.
+
+I worked on BackSlash's audio, fixed client issues, and did some early mobile-related work.
