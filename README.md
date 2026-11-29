@@ -13,6 +13,8 @@ The 2nd social system would be the main set mechanic, the Ballot system, where a
 
 The 3rd main social system was the auction system, which replaces the carousel where players can bid against each other in groups for a higher quality unit.
 
+The 4th main social system was turning every PvE round into a shared raid where everyone works together to take down a big strong foe to get loot.
+
 Smaller things enhanced the social ability, such as being able to cosmetically slap your foes, or having an in-world chat system.
 
 I started with units moving and fighting on a hex grid. Then came the shop, traits, and items. Later work focused on getting multiplayer ready for playtests and making combat easier to read and hear.
