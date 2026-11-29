@@ -1,6 +1,6 @@
 # Development Timeline
 
-This is a detailed summary of the timeline of what was made and when of how Cybernetic Strategy developed over the last year and a half.
+This is a detailed summary of the timeline of what was made and when of how Cybernetic Strategy developed over the last year and a half and is still continuing development unitil April.
 
 ## 2025: Getting the first matches working
 
